@@ -1,0 +1,23 @@
+# MATLAB temporary and generated files
+*.asv
+*.m~
+*.autosave
+*.mex*
+slprj/
+codegen/
+
+# Arduino / ESP32 build artifacts
+build/
+*.bin
+*.elf
+*.map
+*.hex
+.pio/
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
